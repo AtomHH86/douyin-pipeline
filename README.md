@@ -80,6 +80,33 @@ cp -r douyin-pipeline/skills/02-script ~/.claude/skills/   # 例：只要剧本�
 
 对 Agent 说：「用一条龙，入口C，一句话：她发现老公偷偷做了亲子鉴定」。它应先扩写剧本梗概并过剧本评估清单，而不是直接生成视频——说明总控与环节 02 已生效。
 
+
+## 给 AI Agent 的安装使用说明
+
+把下面这段话发给你的 AI Agent（Claude Code / Muse / Codex 等支持 SKILL.md 的 Agent），它会自己完成安装：
+
+```text
+帮我安装这个 skill：https://github.com/AtomHH86/douyin-pipeline
+要求：1) git clone 到你的 skills 目录（整包，不要只装单个环节）；
+2) 安装后先读 SKILL.md 和 references/pipeline-playbook.md，确认三入口七环节的路径；
+3) 汇报安装位置和你理解的触发方式，不要直接开始做视频。
+```
+
+安装后这样用（任选一种入口对 Agent 说）：
+
+```text
+一条龙，复刻这条：<视频链接>          # 入口A：从视频分析开始
+一条龙，按这个剧本做一条：<剧本/故事>  # 入口B：从剧本改写开始
+一条龙，一句话：<创意/选题/金句>       # 入口C：先扩写剧本
+```
+
+Agent 执行规则（已写进总控 SKILL.md，安装即生效）：
+
+- 每环节先读对应 `skills/0X/SKILL.md`，检查点不跳过：方案确认、定妆确认、逐段生成逐段点头。
+- 四条铁律：只借结构不照搬；同场景连贯段长由剧本定；每段画面+声音双验收；每段先有分镜脚本拆到镜。
+- 依赖全包在 `vendor/` 与各分支 skill 内，不需要再装其他技能；生成工具与模型用 Agent 自带的。
+- 付费/额度生成前先向用户确认费用。
+
 ## License
 
 MIT
