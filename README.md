@@ -39,6 +39,47 @@
 3. 每段画面+声音双验收，声音转写核对防串音。
 4. 每段先有分镜脚本，拆到镜写清动作方向，验收逐镜核对。
 
+
+## 安装指南
+
+全包分发，无需另外安装依赖技能。克隆仓库后按你的 Agent 环境三选一：
+
+### 方式一：整包安装（推荐）
+
+```bash
+git clone https://github.com/AtomHH86/douyin-pipeline.git
+# Claude Code
+cp -r douyin-pipeline ~/.claude/skills/
+# Muse / 其他支持 SKILL.md 的 Agent：放到其 skills 目录，如
+cp -r douyin-pipeline ~/workspace/custom-skills/
+```
+
+装好后对 Agent 说「一条龙」并给视频链接 / 剧本 / 一句话创意即可触发；总控 `SKILL.md` 会按入口路由到对应环节子 skill。
+
+### 方式二：只装单个环节
+
+每个分支 skill 都是完整版（脚本与资料已整合在内），单独拷贝即可独立使用：
+
+```bash
+git clone https://github.com/AtomHH86/douyin-pipeline.git
+cp -r douyin-pipeline/skills/02-script ~/.claude/skills/   # 例：只要剧本环节
+```
+
+### 方式三：不装，直接用
+
+把仓库路径告诉 Agent，让它先读 `SKILL.md` 与 `references/pipeline-playbook.md`，再按环节读 `skills/0X/SKILL.md` 执行。适合临时试用。
+
+### 环境要求
+
+- Agent 需支持 SKILL.md 技能格式（Claude Code、Muse、Codex 等）。
+- 环节 01 拆解探针脚本需 Python 3.9+ 与 ffmpeg/ffprobe（`skills/01-video-analysis/scripts/`）。
+- 视频/图片生成需 Agent 自带生成工具或你自己的模型 API；本包只含方法、提示词与脚本，不含模型与密钥。
+- 付费生成前请先确认费用与额度。
+
+### 验证安装
+
+对 Agent 说：「用一条龙，入口C，一句话：她发现老公偷偷做了亲子鉴定」。它应先扩写剧本梗概并过剧本评估清单，而不是直接生成视频——说明总控与环节 02 已生效。
+
 ## License
 
 MIT
