@@ -23,24 +23,24 @@ description: >-
 
 | 分类 ID | 分类名称 | 数量 | 核心适用场景 | 首选 SAFE 标杆（按星数/实测） | 完整分类手册 |
 |---|---|---:|---|---|---|
-| `general` | 🧱 框架与通用工具包 | 122 | 底层渲染引擎（HyperFrames / Remotion / Manim / Canvas）、通用视频导演框架 | `heygen-com/hyperframes`, `hypit-ai/hypit`, `nexu-io/openmotion`, `remotion-dev/skills` | [01-general-frameworks.md](./references/01-general-frameworks.md) |
-| `promo` | 📣 产品宣传与演示 | 123 | SaaS/App 发布片、商业广告、功能演示、Landing Page 动效片 | `feitangyuan/onetake`, `Tejashmakwana/motionmaxxing`, `echris6/motion-video-kit`, `op7418/guizang-product-video-skill` | [02-promo-and-demos.md](./references/02-promo-and-demos.md) |
-| `explainer` | 🎓 讲解科普 | 116 | 科普视频、论文/仓库转视频、Vox 风格信息图、教学旁白课程 | `EverMind-AI/Raven/skills/git-story-film`, `Alisa0808/vox-director`, `vincentsch/explainroo`, `HeyChengC/vibe-knowledge-film` | [03-explainers.md](./references/03-explainers.md) |
-| `editing` | ✂️ 剪辑与后期 | 76 | 已有素材粗剪、自动字幕、去气口静音、B-roll 插入、剪映/达芬奇联动 | `FireRedTeam/FireRed-OpenStoryline`, `0xsline/OpenChatCut`, `Agentchengfeng/chengfeng-videocut-skills`, `JimLiu/baocut` | [04-editing.md](./references/04-editing.md) |
-| `shorts` | 📱 短视频与口播 | 93 | 抖音/小红书/Reels/Shorts 9:16 竖屏爆款、火柴人动画、口播切片 | `kaomei/stickman-video-director`, `artemnovitckii/claude-animation-skills`, `adunext/adu-motion-video`, `lumtekvn/lumreels` | [05-shorts-and-social.md](./references/05-shorts-and-social.md) |
-| `avatar` | 🧑‍💼 数字人 | 11 | 虚拟主播、AI 数字人口播、口型同步（Lip-Sync） | `cclank/lanshu-create-ai-presenter-video`, `heygen-com/skills`, `Upload-Post/avatar-mix` | [06-avatars.md](./references/06-avatars.md) |
-| `story` | 📖 故事与动画 | 44 | 2D/3D 动画短片、手绘卡通、AI 漫剧、多镜头连贯短剧 | `lemomo-ai/lemo-opuscar`, `alchaincyf/huashu-art-motion`, `JohnHeibel/ClaudeAnimationBase`, `gnipbao/story-to-handdrawn-video` | [07-stories-and-animation.md](./references/07-stories-and-animation.md) |
-| `motion` | 🎞 动效与 Logo | 45 | Logo 演绎、动态排版、Lottie/SVG 界面微动效、GIF 工厂 | `diffusionstudio/lottie`, `alexgreensh/anidoodle`, `nolangz/pixel2motion`, `WoYun520/gif-factory` | [08-motion-graphics.md](./references/08-motion-graphics.md) |
-| `craft` | 📝 剧本与学习 | 10 | 编剧脚本、爆款拉片拆解、视频逆向复刻分析 | `jtydhr88/screenwriting-skills`, `eternityspring/reelbench-skills`, `gnipbao/minimax-h3-video-reverse-skill` | [09-scripts-and-learning.md](./references/09-scripts-and-learning.md) |
-| `music` | 🎵 音乐视频 | 22 | 代码 MV、歌词卡点、节拍同步视觉、手绘/黑胶音乐短片 | `JohnHeibel/PDoomVideo`, `EGSECDA/vocaloid-style-mv-pipeline`, `Joker-chichi/claude-mv-skill`, `10291124jcjc-dotcom/ancient-rap-battle` | [10-music-videos.md](./references/10-music-videos.md) |
+| `general` | 🧱 框架与通用工具包 | 122 | 底层渲染引擎（HyperFrames / Remotion / Manim / Canvas）、通用视频导演框架 | `heygen-com/hyperframes`, `hypit-ai/hypit`, `nexu-io/openmotion`, `remotion-dev/skills` | 01-general-frameworks.md |
+| `promo` | 📣 产品宣传与演示 | 123 | SaaS/App 发布片、商业广告、功能演示、Landing Page 动效片 | `feitangyuan/onetake`, `Tejashmakwana/motionmaxxing`, `echris6/motion-video-kit`, `op7418/guizang-product-video-skill` | 02-promo-and-demos.md |
+| `explainer` | 🎓 讲解科普 | 116 | 科普视频、论文/仓库转视频、Vox 风格信息图、教学旁白课程 | `EverMind-AI/Raven/skills/git-story-film`, `Alisa0808/vox-director`, `vincentsch/explainroo`, `HeyChengC/vibe-knowledge-film` | 03-explainers.md |
+| `editing` | ✂️ 剪辑与后期 | 76 | 已有素材粗剪、自动字幕、去气口静音、B-roll 插入、剪映/达芬奇联动 | `FireRedTeam/FireRed-OpenStoryline`, `0xsline/OpenChatCut`, `Agentchengfeng/chengfeng-videocut-skills`, `JimLiu/baocut` | 04-editing.md |
+| `shorts` | 📱 短视频与口播 | 93 | 抖音/小红书/Reels/Shorts 9:16 竖屏爆款、火柴人动画、口播切片 | `kaomei/stickman-video-director`, `artemnovitckii/claude-animation-skills`, `adunext/adu-motion-video`, `lumtekvn/lumreels` | 05-shorts-and-social.md |
+| `avatar` | 🧑‍💼 数字人 | 11 | 虚拟主播、AI 数字人口播、口型同步（Lip-Sync） | `cclank/lanshu-create-ai-presenter-video`, `heygen-com/skills`, `Upload-Post/avatar-mix` | 06-avatars.md |
+| `story` | 📖 故事与动画 | 44 | 2D/3D 动画短片、手绘卡通、AI 漫剧、多镜头连贯短剧 | `lemomo-ai/lemo-opuscar`, `alchaincyf/huashu-art-motion`, `JohnHeibel/ClaudeAnimationBase`, `gnipbao/story-to-handdrawn-video` | 07-stories-and-animation.md |
+| `motion` | 🎞 动效与 Logo | 45 | Logo 演绎、动态排版、Lottie/SVG 界面微动效、GIF 工厂 | `diffusionstudio/lottie`, `alexgreensh/anidoodle`, `nolangz/pixel2motion`, `WoYun520/gif-factory` | 08-motion-graphics.md |
+| `craft` | 📝 剧本与学习 | 10 | 编剧脚本、爆款拉片拆解、视频逆向复刻分析 | `jtydhr88/screenwriting-skills`, `eternityspring/reelbench-skills`, `gnipbao/minimax-h3-video-reverse-skill` | 09-scripts-and-learning.md |
+| `music` | 🎵 音乐视频 | 22 | 代码 MV、歌词卡点、节拍同步视觉、手绘/黑胶音乐短片 | `JohnHeibel/PDoomVideo`, `EGSECDA/vocaloid-style-mv-pipeline`, `Joker-chichi/claude-mv-skill`, `10291124jcjc-dotcom/ancient-rap-battle` | 10-music-videos.md |
 
 ### 专项内置源码手册与工具
-- 📊 **16 项端到端同题实测与 Opus 5.5 标杆样片**：[00-benchmarks-and-opus-showcase.md](./references/00-benchmarks-and-opus-showcase.md)
+- 📊 **16 项端到端同题实测与 Opus 5.5 标杆样片**：00-benchmarks-and-opus-showcase.md
 - 🔍 **视频逆向拆解与提示词反推主流程（融合 `rea-video` 源码）**：[11-video-reverse-workflow.md](./references/11-video-reverse-workflow.md)
 - 🧠 **11 类画面制作方式、7 类 AI 加工、转场与声音/素材核查手册**：[12-visual-taxonomy-and-audio.md](./references/12-visual-taxonomy-and-audio.md)
 - 📝 **视频提示词反推模板、开放 `VIDEO.md` 规范与多路线复刻指南**：[13-videomd-prompt-and-remake.md](./references/13-videomd-prompt-and-remake.md)
 - ⚙️ **662 技能极速检索脚本**：[query_skills.py](./scripts/query_skills.py) ｜ **零依赖视频切镜抽帧反推脚本**：[reverse_video_probe.py](../../scripts/reverse_video_probe.py)
-- 📦 **全量 662 条双语 JSON 词库**：[skills_catalog.json](./resources/skills_catalog.json)
+- 📦 **全量 662 条双语 JSON 词库**：skills_catalog.json
 
 ---
 
@@ -66,7 +66,7 @@ python3 ~/.agents/skills/video-code-studio/scripts/reverse_video_probe.py ref.mp
 
 ### 模式 A：开源 Skill 精准选型与安全复用
 1. **明确需求形态**：锁定 10 大分类之一、画幅（16:9 / 9:16）、有无实拍素材及是否零付费 API。
-2. **检索与对比**：用 `query_skills.py` 或对应 `references/01..10-*.md` 筛出 3–5 个 `SAFE` 候选，结合 [00-benchmarks-and-opus-showcase.md](./references/00-benchmarks-and-opus-showcase.md) 的实测耗时与观感给出推荐。
+2. **检索与对比**：用 `query_skills.py` 或对应 `references/01..10-*.md` 筛出 3–5 个 `SAFE` 候选，结合 00-benchmarks-and-opus-showcase.md 的实测耗时与观感给出推荐。
 3. **安全审查红线**：全库 `SAFE` 640 个、`CAUTION` 22 个。默认优先推荐 `SAFE`；若涉及 `CAUTION` 仓库，必须显式提示风险与审计链接，**未经用户明确同意严禁自动执行其安装或远程脚本**。
 
 ### 模式 B：视频逆向拆解与提示词反推（参考融合 `rea-video` 完整源码）

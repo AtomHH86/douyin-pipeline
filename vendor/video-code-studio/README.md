@@ -35,17 +35,17 @@
 
 | 序号 | 分类 / 模块 | 名称 | 数量 / 内容 | 核心适用场景 | 完整手册 |
 |---:|---|---|---:|---|---|
-| 0 | `benchmark` | 🧪 端到端实测基准 | 16 项实测 + 4 标杆 | 16 个头部 Skill 同题耗时、有声/无声与视觉观感实测对比 | [00-benchmarks-and-opus-showcase.md](./references/00-benchmarks-and-opus-showcase.md) |
-| 1 | `general` | 🧱 框架与通用工具包 | 122 个 | 底层纯代码视频渲染引擎、多管线导演框架与通用视频工具包 | [01-general-frameworks.md](./references/01-general-frameworks.md) |
-| 2 | `promo` | 📣 产品宣传与演示 | 123 个 | SaaS/App 发布片、商业广告、功能演示与 Landing Page 动效片 | [02-promo-and-demos.md](./references/02-promo-and-demos.md) |
-| 3 | `explainer` | 🎓 讲解科普 | 116 个 | 科普解说、论文/代码仓库转视频、Vox 风格信息图与旁白课程 | [03-explainers.md](./references/03-explainers.md) |
-| 4 | `editing` | ✂️ 剪辑与后期 | 76 个 | 已有素材自动粗剪、去静音口癖、字幕特效、B-roll 配对与剪映联动 | [04-editing.md](./references/04-editing.md) |
-| 5 | `shorts` | 📱 短视频与口播 | 93 个 | 抖音/小红书/Reels/Shorts 9:16 竖屏爆款、火柴人动画与口播切片 | [05-shorts-and-social.md](./references/05-shorts-and-social.md) |
-| 6 | `avatar` | 🧑‍💼 数字人 | 11 个 | 虚拟主播、AI 数字人口播、口型同步（Lip-Sync）与虚拟形象驱动 | [06-avatars.md](./references/06-avatars.md) |
-| 7 | `story` | 📖 故事与动画 | 44 个 | 2D/3D 动画短片、手绘卡通、AI 漫剧、多镜头连贯短剧与电影感叙事 | [07-stories-and-animation.md](./references/07-stories-and-animation.md) |
-| 8 | `motion` | 🎞 动效与 Logo | 45 个 | Logo 演绎、片头标题、动态排版、Lottie/SVG 微动效与 GIF 工厂 | [08-motion-graphics.md](./references/08-motion-graphics.md) |
-| 9 | `craft` | 📝 剧本与学习 | 10 个 | 编剧脚本创作、爆款视频逐帧拉片拆解、镜头语言逆向复刻 | [09-scripts-and-learning.md](./references/09-scripts-and-learning.md) |
-| 10 | `music` | 🎵 音乐视频 | 22 个 | 代码驱动 MV、节拍卡点同步、歌词动画、黑胶视觉与手绘音乐短片 | [10-music-videos.md](./references/10-music-videos.md) |
+| 0 | `benchmark` | 🧪 端到端实测基准 | 16 项实测 + 4 标杆 | 16 个头部 Skill 同题耗时、有声/无声与视觉观感实测对比 | 00-benchmarks-and-opus-showcase.md |
+| 1 | `general` | 🧱 框架与通用工具包 | 122 个 | 底层纯代码视频渲染引擎、多管线导演框架与通用视频工具包 | 01-general-frameworks.md |
+| 2 | `promo` | 📣 产品宣传与演示 | 123 个 | SaaS/App 发布片、商业广告、功能演示与 Landing Page 动效片 | 02-promo-and-demos.md |
+| 3 | `explainer` | 🎓 讲解科普 | 116 个 | 科普解说、论文/代码仓库转视频、Vox 风格信息图与旁白课程 | 03-explainers.md |
+| 4 | `editing` | ✂️ 剪辑与后期 | 76 个 | 已有素材自动粗剪、去静音口癖、字幕特效、B-roll 配对与剪映联动 | 04-editing.md |
+| 5 | `shorts` | 📱 短视频与口播 | 93 个 | 抖音/小红书/Reels/Shorts 9:16 竖屏爆款、火柴人动画与口播切片 | 05-shorts-and-social.md |
+| 6 | `avatar` | 🧑‍💼 数字人 | 11 个 | 虚拟主播、AI 数字人口播、口型同步（Lip-Sync）与虚拟形象驱动 | 06-avatars.md |
+| 7 | `story` | 📖 故事与动画 | 44 个 | 2D/3D 动画短片、手绘卡通、AI 漫剧、多镜头连贯短剧与电影感叙事 | 07-stories-and-animation.md |
+| 8 | `motion` | 🎞 动效与 Logo | 45 个 | Logo 演绎、片头标题、动态排版、Lottie/SVG 微动效与 GIF 工厂 | 08-motion-graphics.md |
+| 9 | `craft` | 📝 剧本与学习 | 10 个 | 编剧脚本创作、爆款视频逐帧拉片拆解、镜头语言逆向复刻 | 09-scripts-and-learning.md |
+| 10 | `music` | 🎵 音乐视频 | 22 个 | 代码驱动 MV、节拍卡点同步、歌词动画、黑胶视觉与手绘音乐短片 | 10-music-videos.md |
 | 11 | `reverse` | 🔍 视频逆向与反推主流程 | 融合源码 | 6 大拆解维度、零依赖/CLI 双路线、看图融合准则、特殊时刻抓帧 | [11-video-reverse-workflow.md](./references/11-video-reverse-workflow.md) |
 | 12 | `taxonomy` | 🧠 11 类画面与声音/素材核查 | 融合源码 | 11 类底层画面、7 类 AI 加工、12 组易混对照、10 类转场与声音判别 | [12-visual-taxonomy-and-audio.md](./references/12-visual-taxonomy-and-audio.md) |
 | 13 | `videomd` | 📋 提示词反推模板与复刻指南 | 融合源码 | `VIDEO.md` 规范、AI/代码三类提示词反推公式、`intent.yaml` 换主体复刻 | [13-videomd-prompt-and-remake.md](./references/13-videomd-prompt-and-remake.md) |
