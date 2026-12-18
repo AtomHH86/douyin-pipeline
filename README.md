@@ -30,7 +30,7 @@
 
 ## 依赖（全包，无需另外安装）
 
-全部依赖随包分发在 `vendor/`，克隆即用：drama-skills（剧本，MIT）、handraw-style（封面编号库，保留作者出处）、long-video（长视频规则）、video-code-studio（拆解探针，MIT）。详见 `vendor/README.md`。其余开源方法已吸收进各子 skill，来源见 `references/sources.md`。
+全部依赖随包分发在 `vendor/`，且每个分支 skill 内含本环节完整脚本与资料（单独拷贝任一 `skills/0X/` 即可独立使用），克隆即用：drama-skills（剧本，MIT）、handraw-style（封面编号库，保留作者出处）、long-video（长视频规则）、video-code-studio（拆解探针，MIT）。详见 `vendor/README.md`。其余开源方法已吸收进各子 skill，来源见 `references/sources.md`。
 
 ## 四条铁律
 

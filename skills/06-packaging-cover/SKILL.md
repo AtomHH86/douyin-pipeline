@@ -18,3 +18,5 @@ description: 一条龙环节6：包装组装（字幕/钩子/BGM/声明）与封
 - 字幕避平台 UI 安全区（底部文案区/右侧按钮列），关键词高亮不遮脸。
 - 配音兜底：生成模型声音不可用时用免费 TTS（edge-tts 类）+ 字级时间戳对齐字幕；先试听再混。
 - 合成前清废弃片段（同前缀坏版本会混入成片）。
+
+本分支完整版：handraw-style 封面编号库全文在 `handraw-style/`（保留作者出处），drama-skills edit 子技能在 `drama-skills/`，MIT 见 LICENSE。

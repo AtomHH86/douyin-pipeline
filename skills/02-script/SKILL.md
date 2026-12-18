@@ -12,3 +12,5 @@ description: 一条龙环节2：剧本改写（入口B）、一句话扩写（�
 人物声纹：每人定说话习惯/句长/口头禅，台词按声纹写不串腔；固定收尾角色（如鉴定人）声纹固定：平静短句、点题+私信引导。
 参考：drama-skills（zenstory-ai，MIT）的 develop/write/review 子技能；McKee 三幕与批评-改写循环。
 产出：完整剧本（逐段台词+收尾）+ 分段表（段长按台词量：中文口播 4–5 字/秒+留白）。
+
+本分支完整版：drama-skills 剧本子技能全文在 `drama-skills/`（总控/develop/write/review/novel-analyze/breakdown），MIT 见 LICENSE。

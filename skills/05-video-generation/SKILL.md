@@ -19,3 +19,5 @@ description: 一条龙环节5：逐段视频生成（结合长视频技能：同
 - 分镜表运镜栏用标准词：dolly-in/out（推/拉，保视差）、pan/tilt（摇/俯仰）、tracking（跟拍）、orbit（环绕）、handheld（手持）、whip pan（甩镜转场）、crash zoom（急推强调）、slow zoom（渐紧）。
 - 主体静则动镜，镜静则动主体；运镜写物理描述+情绪目的，不堆术语。
 - 模型适配：不同视频模型提示词语法不同（多镜 Shot 1/2/3、音频原生台词引号、电影式段落），换模型先查该模型语法再组装。
+
+本分支完整版：long-video 长视频技能全文在 `long-video/`，drama-skills produce 子技能在 `drama-skills/`，MIT 见 LICENSE。
