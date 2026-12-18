@@ -28,13 +28,9 @@
 - `skills/01-07/` 各环节子 skill（标准 SKILL.md 格式，可单独安装使用）
 - `references/pipeline-playbook.md` 完整细则与模板库
 
-## 依赖与参考（不随包分发，按需自装）
+## 依赖（全包，无需另外安装）
 
-- 剧本参考：zenstory-ai/drama-skills（MIT）
-- 封面风格库：yang0/handraw-style（保留作者出处）
-- 视频拆解：video-code-studio 类探针工具
-- 长视频生成规则已并入环节 05
-- 各环节开源方法来源见 `references/sources.md`（分析/角色一致性/运镜/混音/复盘选题/合规）
+全部依赖随包分发在 `vendor/`，克隆即用：drama-skills（剧本，MIT）、handraw-style（封面编号库，保留作者出处）、long-video（长视频规则）、video-code-studio（拆解探针，MIT）。详见 `vendor/README.md`。其余开源方法已吸收进各子 skill，来源见 `references/sources.md`。
 
 ## 四条铁律
 

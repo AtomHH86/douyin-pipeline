@@ -12,7 +12,7 @@ description: |
 
 ## 环节路径与子 skills（标准化打包，可上传 GitHub 公开使用）
 
-入口A 复刻→`skills/01-video-analysis`；入口B/C→`skills/02-script` 起。之后依次：`03-storyboard-prompts` 分镜提示词 → `04-visual-assets` 人物/场景/道具 → `05-video-generation` 视频生成（已结合 long-video 长视频技能规则）→ `06-packaging-cover` 包装与封面 → `07-publish-review` 打包发布复盘。每环节执行前读对应子 skill。
+入口A 复刻→`skills/01-video-analysis`；入口B/C→`skills/02-script` 起。之后依次：`03-storyboard-prompts` 分镜提示词 → `04-visual-assets` 人物/场景/道具 → `05-video-generation` 视频生成（已结合 long-video 长视频技能规则）→ `06-packaging-cover` 包装与封面 → `07-publish-review` 打包发布复盘。每环节执行前读对应子 skill。依赖全包在 `vendor/`（drama-skills/handraw-style/long-video/video-code-studio），无需另外安装。
 
 ## 四条铁律（海哥定，2026-12-18）
 
