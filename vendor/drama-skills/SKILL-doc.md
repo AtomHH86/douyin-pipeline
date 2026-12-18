@@ -1,6 +1,6 @@
 ---
 name: drama-skills
-description: AI 短剧剧本技能参考库（zenstory-ai/drama-skills，MIT，https://github.com/zenstory-ai/drama-skills）。12 个子技能：剧本开发/写作、视觉设定、分镜、图片/视频提示词、审查等。一条龙流水线的剧本环节参考：连戏锁/锁定词、人物声纹、五份文档分工。海哥 2026-12-18 定装。
+description: AI 短剧剧本技能参考库（zenstory-ai/drama-skills，MIT，https://github.com/zenstory-ai/drama-skills）。12 个子技能：剧本开发/写作、视觉设定、分镜、图片/视频提示词、审查等。一条龙流水线的剧本环节参考：连戏锁/锁定词、人物声纹、五份文档分工。用户 2026-12-18 定装。
 ---
 
 # drama-skills（本地安装说明）

@@ -108,7 +108,7 @@
 | 改写方案 | `<工作目录>/remake-<slug>.md`（同步 Drive「抖音账号分析」，新版替换） |
 | 定妆照 | `<工作目录>/cast/<角色>-<造型>.webp` |
 | 分段与成片 | `<工作目录>/video-projects/<项目ID>/segmentN.mp4`、`final.mp4`、`cover-final.jpg` |
-| Drive 存档 | 「抖音账号分析」文件夹（ID `1JaqoKn6fK6aqnlzdB3EB7dmIcrB0z9iw`） |
+| Drive 存档 | 「抖音账号分析」文件夹（ID `<见 config>`） |
 
 ## 技能与工具
 
