@@ -1,4 +1,4 @@
-# 开源参考来源（方法吸收，未随包分发代码）
+# 开源参考来源（方法吸收；vendor/ 内为随包分发的依赖全文）
 
 - 剧本：zenstory-ai/drama-skills（MIT）；awesome-short-drama-skills 清单；wind-comic screenwriter；liangdabiao/Seedance2-Storyboard-Generator
 - 封面：yang0/handraw-style（保留出处）

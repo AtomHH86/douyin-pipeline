@@ -1,11 +1,11 @@
 ---
 name: douyin-pipeline
-description: 短视频一条龙：给视频链接（复刻）、现成剧本、或一句话创意，做成一条短视频（分析/剧本/分镜/定妆/生成/封面/打包复盘）。用户说「一条龙」「复刻这条」「按这个剧本做一条」「把这个做成视频」时用。
+description: 短视频一条龙：给视频链接（复刻）、现成剧本、或一句话创意，做成一条短视频（分析/剧本/分镜/定妆/生成/封面/打包复盘）。用户说「一条龙」「复刻这条」「按这个剧本做一条」「把这个做成视频」时用。不用于：单段短视频生成、纯提示词写作、已有视频的简单剪辑。
 ---
 
 # 短视频一条龙
 
-配置先读 `references/config.md`（称呼/存档/账号口径/封面风格/发布时间）。细节与模板见 `references/pipeline-playbook.md`，每阶段执行前读 `references/stages/0X-*.md`。
+配置先读 `references/config.md`；若仍是占位符，一次性问用户必填项，或按默认值执行（称呼=用户、存档=工作目录、发布时间=不定）。模板见 `references/templates.md`，已知坑见 `references/lessons.md`，每阶段执行前读 `references/stages/0X-*.md`。
 
 ## 入口
 - A 复刻：视频链接 → 01 分析起
@@ -40,3 +40,9 @@ description: 短视频一条龙：给视频链接（复刻）、现成剧本、�
 
 ## 依赖（全包，单份 vendor）
 `vendor/`：drama-skills（剧本，MIT）、handraw-style（封面编号库，保留出处）、long-video（长视频规则）、video-code-studio（拆解参考，MIT）。探针脚本 `scripts/reverse_video_probe.py`（Python 3.9+、ffmpeg）。
+
+## 异常处理
+- 链接解析失败：让用户发原视频文件或换短链重试，不编造数据。
+- 看不了图/视频：让用户截图或描述，按分镜清单逐项问。
+- 生成失败/额度不足：停在当前段，说明原因，给外部工具备选，不静默重试绕过。
+- 审核不过（改写评分/合规）：回到对应阶段修改再评，不带病进下一阶段。

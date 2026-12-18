@@ -8,7 +8,7 @@
 
 ```text
 帮我安装这个 skill：https://github.com/AtomHH86/douyin-pipeline
-装好后告诉我怎么用。
+装到你的 skills 目录（如 ~/.claude/skills/douyin-pipeline），装好后告诉我怎么用。
 ```
 
 ## 使用
@@ -34,6 +34,6 @@ AI 会一步步做，每一步先给你确认：方案 → 人物定妆 → 逐�
 
 - 全部依赖已打包在仓库里（vendor/ 单份），不用再装别的；个人配置改 `references/config.md`。
 - AI 没有图片/视频生成能力也能用：它出全套提示词包，一步步指导你在即梦/可灵等工具生成，你把结果发回给它验收打包。
-- 细节见 `references/pipeline-playbook.md`，开源来源见 `references/sources.md`。
+- 细节见 `references/templates.md` 与 `references/lessons.md`，开源来源见 `references/sources.md`。
 
 MIT License

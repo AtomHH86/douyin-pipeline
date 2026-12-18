@@ -39,7 +39,7 @@ description: >-
 - 🔍 **视频逆向拆解与提示词反推主流程（融合 `rea-video` 源码）**：[11-video-reverse-workflow.md](./references/11-video-reverse-workflow.md)
 - 🧠 **11 类画面制作方式、7 类 AI 加工、转场与声音/素材核查手册**：[12-visual-taxonomy-and-audio.md](./references/12-visual-taxonomy-and-audio.md)
 - 📝 **视频提示词反推模板、开放 `VIDEO.md` 规范与多路线复刻指南**：[13-videomd-prompt-and-remake.md](./references/13-videomd-prompt-and-remake.md)
-- ⚙️ **662 技能极速检索脚本**：[query_skills.py](./scripts/query_skills.py) ｜ **零依赖视频切镜抽帧反推脚本**：[reverse_video_probe.py](./scripts/reverse_video_probe.py)
+- ⚙️ **662 技能极速检索脚本**：[query_skills.py](./scripts/query_skills.py) ｜ **零依赖视频切镜抽帧反推脚本**：[reverse_video_probe.py](../../scripts/reverse_video_probe.py)
 - 📦 **全量 662 条双语 JSON 词库**：[skills_catalog.json](./resources/skills_catalog.json)
 
 ---
