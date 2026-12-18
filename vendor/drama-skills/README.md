@@ -89,9 +89,9 @@ done
 
 </details>
 
-也可在 [ClawHub](https://clawhub.ai/) 中查找安装（清单见 [`.clawhub/publish.json`](.clawhub/publish.json)）。技能本身统一使用宿主中立的技能名（如 `short-drama`、`short-drama-write`），调用前缀随运行环境而变：Claude Code 与 Antigravity 用 `/short-drama`，Codex 用 `$short-drama`，其他支持 Agent Skill 规范的环境直接用技能名或自然语言描述任务；下文示例统一以 `$` 为例，按所用宿主替换或省略前缀即可。
+也可在 [ClawHub](https://clawhub.ai/) 中查找安装（清单见 `.clawhub/publish.json`）。技能本身统一使用宿主中立的技能名（如 `short-drama`、`short-drama-write`），调用前缀随运行环境而变：Claude Code 与 Antigravity 用 `/short-drama`，Codex 用 `$short-drama`，其他支持 Agent Skill 规范的环境直接用技能名或自然语言描述任务；下文示例统一以 `$` 为例，按所用宿主替换或省略前缀即可。
 
-> 版本变更见 [CHANGELOG.md](CHANGELOG.md) 与 [Releases](https://github.com/zenstory-ai/drama-skills/releases)；旧项目升级见[「升级到新版本后要做什么」](#升级到新版本后要做什么)。
+> 版本变更见 CHANGELOG.md 与 [Releases](https://github.com/zenstory-ai/drama-skills/releases)；旧项目升级见[「升级到新版本后要做什么」](#升级到新版本后要做什么)。
 
 ## 快速开始
 
@@ -140,11 +140,11 @@ done
 
 ## 看看它的输出
 
-下面节选来自仓库样例与实测运行，省略处标为「……」。原著快评回填对照、设定兑现表、剪辑实测与模型摸底记录见[真实产出节选](docs/real-outputs.md)。
+下面节选来自仓库样例与实测运行，省略处标为「……」。原著快评回填对照、设定兑现表、剪辑实测与模型摸底记录见真实产出节选。
 
 ### 一集写出来是什么样
 
-公开样例 [《让你管账号》EP001](examples/creator-first/EP001/) 中，同一个镜头在四份文档里各管一层。剧本只写戏剧动作与对白：
+公开样例 《让你管账号》EP001 中，同一个镜头在四份文档里各管一层。剧本只写戏剧动作与对白：
 
 ```markdown
 [OS] 其他军团的人：火箭军？四个号，加起来四个粉吧。
@@ -186,7 +186,7 @@ done
 > the young man remaining at the right edge. ……
 ```
 
-四份原文：[`剧本.md`](examples/creator-first/EP001/剧本.md) · [`视觉设定.md`](examples/creator-first/EP001/视觉设定.md) · [`分镜.md`](examples/creator-first/EP001/分镜.md) · [`视频提示词.md`](examples/creator-first/EP001/视频提示词.md)。
+四份原文：`剧本.md` · `视觉设定.md` · `分镜.md` · `视频提示词.md`。
 
 ### 漏项和不一致会自动报错
 
@@ -263,11 +263,11 @@ flowchart LR
 
 ### 参考图在外部工具里生成、不放进项目目录，还能写图生视频提示词吗？
 
-可以，这正是默认方式。项目里没有现成图片时，分镜会按出场人物、场景、道具和起始帧生成逐镜挂图计划，视频提示词照常按图生视频写出，并标明每镜挂哪几张图、按什么顺序挂、每张管什么；只有让套件直接调用接口生成时才需要把实图放进项目。详见[漫剧创作全流程指引](docs/comic-drama-workflow.md)。
+可以，这正是默认方式。项目里没有现成图片时，分镜会按出场人物、场景、道具和起始帧生成逐镜挂图计划，视频提示词照常按图生视频写出，并标明每镜挂哪几张图、按什么顺序挂、每张管什么；只有让套件直接调用接口生成时才需要把实图放进项目。详见漫剧创作全流程指引。
 
 ### 视频生成提交后中断了，需要重投吗？
 
-先找回原任务，避免重复扣费。内置生成接口拿到平台任务 ID 后会立即保存到本地；中断后先让 `$short-drama-produce` 运行 `audit` 定位未完结任务，再用 `collect` 取回已有结果。确认原任务已在平台侧失败且无结果可取后，再重新预览确认重投。详见[确认后生产](skills/short-drama-produce/SKILL.md)。
+先找回原任务，避免重复扣费。内置生成接口拿到平台任务 ID 后会立即保存到本地；中断后先让 `$short-drama-produce` 运行 `audit` 定位未完结任务，再用 `collect` 取回已有结果。确认原任务已在平台侧失败且无结果可取后，再重新预览确认重投。详见确认后生产。
 
 ### 需要本地 GPU 吗？生图和生视频怎么计费？
 
@@ -275,11 +275,11 @@ flowchart LR
 
 ### 静态漫剧（关键帧切换 + 配音）也要写视频提示词吗？
 
-不用。分镜首帧与图片提示词可直接进入生产预览与配音剪辑，跳过视频提示词环节。完整串法见[漫剧创作全流程指引](docs/comic-drama-workflow.md)。
+不用。分镜首帧与图片提示词可直接进入生产预览与配音剪辑，跳过视频提示词环节。完整串法见漫剧创作全流程指引。
 
 ### 升级到新版本后要做什么？
 
-重跑同一条安装命令即可更新技能。若旧项目跨越了字段或校验规则调整，按 [CHANGELOG.md](CHANGELOG.md) 中的升级说明修改文档后，对每集跑一次 `creator_markdown_check.py`（已剪辑剧集再跑一次 `edit_tool.py check`）核对即可。
+重跑同一条安装命令即可更新技能。若旧项目跨越了字段或校验规则调整，按 CHANGELOG.md 中的升级说明修改文档后，对每集跑一次 `creator_markdown_check.py`（已剪辑剧集再跑一次 `edit_tool.py check`）核对即可。
 
 ## 致谢
 
